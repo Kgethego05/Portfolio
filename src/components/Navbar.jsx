@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Button from "./Button";
-import cv from "../assets/documents/kgethego_CV.pdf";
+import cv from "../assets/documents/kgethego_Mabilo_cv.pdf";
 
 function Navbar() {
 

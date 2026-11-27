@@ -17,7 +17,7 @@ import contact from "../data/contact";
 import socials from "../data/socials";
 
 import profile from "../assets/images/profile.jpg";
-import cv from "../assets/documents/kgethego_CV.pdf";
+import cv from "../assets/documents/kgethego_Mabilo_cv.pdf";
 
 function HomePage() {
 

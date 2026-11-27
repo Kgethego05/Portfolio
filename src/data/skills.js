@@ -23,6 +23,17 @@ const skills = [
     },
 
     {
+        title: "AI & Integrations",
+        skills: [
+            "Gemini API",
+            "LLM API integration",
+            "Prompt Engineering",
+            "GitHub Copilot",
+            "ChatGPT/Claude"
+        ]
+    },
+
+    {
         title: "Database",
         skills: [
             "PostgreSQL",
